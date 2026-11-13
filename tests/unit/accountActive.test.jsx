@@ -76,7 +76,8 @@ describe('記帳表單的支付方式下拉', () => {
 });
 
 describe('支付工具管理', () => {
-  const t = (zh) => $$('button').find((b) => b.textContent === zh);
+  // 卡片按鈕只有 icon，用 aria-label 找
+  const t = (zh) => $$('button').find((b) => b.getAttribute('aria-label') === zh);
 
   it('停用的帳戶另成「已停用」一區，按鈕變成啟用；啟用中的有停用鈕', async () => {
     const onSetActive = vi.fn(async () => {});

@@ -2,6 +2,9 @@
 
 This file records version updates for Smart Finance Tracker.
 
+- Improved the edit, deactivate and delete buttons on payment method cards, now shown as icons
+- Improved spacing in payment method cards, with roomier detail lines
+
 ## [1.34.3] - Nov-13 2026
 - Improved category trends in Spending Analysis to sort by this month's spending, matching the dashboard order
 - Improved the close button on every pop-up, now a white line × outside the card's top-right corner
