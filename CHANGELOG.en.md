@@ -2,6 +2,7 @@
 
 This file records version updates for Smart Finance Tracker.
 
+## [1.34.4] - Dec-13 2026
 - Improved the edit, deactivate and delete buttons on payment method cards, now shown as icons
 - Improved spacing in payment method cards, with roomier detail lines
 - Fixed the split settlement card showing two divider lines when there is payment history
