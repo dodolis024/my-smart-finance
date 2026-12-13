@@ -46,3 +46,6 @@ scripts/seed-*.sql
 
 # Personal files
 .cursor/
+
+# Local research notes / retrieval logs (may contain personal spending data)
+research/

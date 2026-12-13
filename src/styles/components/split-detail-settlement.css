@@ -77,7 +77,8 @@
   color: var(--color-text);
 }
 
-.split-settlement__row:last-child {
+.split-settlement__row:last-child,
+.split-settlement__row:has(+ .split-settlement__history-toggle) {
   border-bottom: none;
 }
 
