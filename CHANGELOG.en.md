@@ -2,6 +2,7 @@
 
 This file records version updates for Smart Finance Tracker.
 
+## [1.34.5] - Dec-14 2026
 - Fixed the streak pop-up overflowing its card on phones, now scrolling inside the card
 
 ## [1.34.4] - Dec-13 2026
