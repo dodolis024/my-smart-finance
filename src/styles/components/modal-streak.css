@@ -20,7 +20,9 @@
 .reaction-modal__dialog {
   position: relative;
   width: min(560px, calc(100% - 2rem));
+  max-height: calc(100dvh - 8dvh);
   margin: 8dvh auto 0;
+  overflow-y: auto;
   background: var(--color-card);
   border-radius: 14px;
   padding: 1.5rem;
